@@ -1,9 +1,7 @@
-﻿streamlit
-pandas
-urllib3
-collections
-requests
-idna
-selenium
-webdriver-manager
-
+streamlit==1.38.0
+pandas==2.1.1
+urllib3==2.0.4
+requests==2.31.0
+idna==3.4
+selenium==5.8.0
+webdriver-manager==4.0.0
